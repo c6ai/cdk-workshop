@@ -14,14 +14,14 @@
     "@aws-cdk/assert": "1.130.0",
     "@types/jest": "^26.0.10",
     "@types/node": "10.17.27",
-    "aws-cdk": "1.130.0",
-    "jest": "^26.4.2",
-    "ts-jest": "^26.2.0",
+    "aws-cdk": "1.203.0",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.6",
     "ts-node": "^9.0.0",
     "typescript": "~3.9.7"
   },
   "dependencies": {
-    "@aws-cdk-containers/ecs-service-extensions": "1.130.0",
+    "@aws-cdk-containers/ecs-service-extensions": "2.0.1-alpha.781",
     "@aws-cdk/aws-ec2": "1.130.0",
     "@aws-cdk/aws-ecs": "1.130.0",
     "@aws-cdk/aws-rds": "1.130.0",
